@@ -6,3 +6,7 @@
 # Commit #2 - Updated on 2018-01-15 13:06:20
     def set(self, key, val):
         self.data[key] = val
+
+# Commit #7 - Updated on 2018-02-06 20:31:47
+    def get(self, key):
+        return self.data.get(key)
