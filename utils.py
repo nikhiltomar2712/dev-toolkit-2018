@@ -2,3 +2,7 @@
 # Commit #5 - Updated on 2018-01-25 16:30:07
 def format_string(s):
     return s.strip().capitalize()
+
+# Commit #9 - Updated on 2018-02-13 01:13:55
+def reverse_list(lst):
+    return lst[::-1]
