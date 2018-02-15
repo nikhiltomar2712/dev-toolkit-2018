@@ -10,3 +10,7 @@
 # Commit #7 - Updated on 2018-02-06 20:31:47
     def get(self, key):
         return self.data.get(key)
+
+# Commit #11 - Updated on 2018-02-15 07:41:03
+    def get(self, key):
+        return self.data.get(key)
