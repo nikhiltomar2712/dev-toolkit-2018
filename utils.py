@@ -6,3 +6,7 @@ def format_string(s):
 # Commit #9 - Updated on 2018-02-13 01:13:55
 def reverse_list(lst):
     return lst[::-1]
+
+# Commit #15 - Updated on 2018-02-26 11:46:32
+def format_string(s):
+    return s.strip().capitalize()
