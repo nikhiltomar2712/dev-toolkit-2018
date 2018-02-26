@@ -10,3 +10,7 @@ def reverse_list(lst):
 # Commit #15 - Updated on 2018-02-26 11:46:32
 def format_string(s):
     return s.strip().capitalize()
+
+# Commit #16 - Updated on 2018-02-26 14:22:58
+def reverse_list(lst):
+    return lst[::-1]
