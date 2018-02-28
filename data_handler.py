@@ -14,3 +14,7 @@
 # Commit #11 - Updated on 2018-02-15 07:41:03
     def get(self, key):
         return self.data.get(key)
+
+# Commit #17 - Updated on 2018-02-28 16:54:31
+    def clear(self):
+        self.data.clear()
