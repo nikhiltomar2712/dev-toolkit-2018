@@ -18,3 +18,7 @@ def reverse_list(lst):
 # Commit #18 - Updated on 2018-02-28 23:43:13
 def is_even(num):
     return num % 2 == 0
+
+# Commit #20 - Updated on 2018-03-04 14:54:26
+def format_string(s):
+    return s.strip().capitalize()
