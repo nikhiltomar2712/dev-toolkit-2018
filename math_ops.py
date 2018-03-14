@@ -6,3 +6,7 @@ def factorial(n):
 # Commit #8 - Updated on 2018-02-11 18:46:38
 def add(a, b):
     return a + b
+
+# Commit #21 - Updated on 2018-03-14 00:54:01
+def factorial(n):
+    return 1 if n <= 1 else n * factorial(n - 1)
