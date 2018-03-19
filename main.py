@@ -16,3 +16,7 @@
 
 # Commit #14 - Updated on 2018-02-19 18:57:30
     print('Running system checks...')
+
+# Commit #22 - Updated on 2018-03-19 03:50:06
+if __name__ == '__main__':
+    print('Initializing project...')
