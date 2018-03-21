@@ -22,3 +22,7 @@ def is_even(num):
 # Commit #20 - Updated on 2018-03-04 14:54:26
 def format_string(s):
     return s.strip().capitalize()
+
+# Commit #23 - Updated on 2018-03-21 09:04:12
+def format_string(s):
+    return s.strip().capitalize()
