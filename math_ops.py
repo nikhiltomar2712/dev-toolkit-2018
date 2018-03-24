@@ -10,3 +10,7 @@ def add(a, b):
 # Commit #21 - Updated on 2018-03-14 00:54:01
 def factorial(n):
     return 1 if n <= 1 else n * factorial(n - 1)
+
+# Commit #25 - Updated on 2018-03-24 20:49:13
+def factorial(n):
+    return 1 if n <= 1 else n * factorial(n - 1)
