@@ -22,3 +22,7 @@
 # Commit #19 - Updated on 2018-03-03 17:45:51
     def get(self, key):
         return self.data.get(key)
+
+# Commit #26 - Updated on 2018-03-31 09:19:53
+    def remove(self, key):
+        return self.data.pop(key, None)
