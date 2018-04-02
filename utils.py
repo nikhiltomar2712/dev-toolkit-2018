@@ -26,3 +26,7 @@ def format_string(s):
 # Commit #23 - Updated on 2018-03-21 09:04:12
 def format_string(s):
     return s.strip().capitalize()
+
+# Commit #27 - Updated on 2018-04-02 17:18:21
+def format_string(s):
+    return s.strip().capitalize()
