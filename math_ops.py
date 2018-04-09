@@ -14,3 +14,7 @@ def factorial(n):
 # Commit #25 - Updated on 2018-03-24 20:49:13
 def factorial(n):
     return 1 if n <= 1 else n * factorial(n - 1)
+
+# Commit #28 - Updated on 2018-04-09 05:01:01
+def factorial(n):
+    return 1 if n <= 1 else n * factorial(n - 1)
