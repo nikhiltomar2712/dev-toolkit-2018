@@ -26,3 +26,7 @@
 # Commit #26 - Updated on 2018-03-31 09:19:53
     def remove(self, key):
         return self.data.pop(key, None)
+
+# Commit #29 - Updated on 2018-04-22 02:36:56
+    def clear(self):
+        self.data.clear()
