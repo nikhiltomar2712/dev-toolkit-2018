@@ -30,3 +30,7 @@ def format_string(s):
 # Commit #27 - Updated on 2018-04-02 17:18:21
 def format_string(s):
     return s.strip().capitalize()
+
+# Commit #31 - Updated on 2018-05-02 04:12:10
+def is_even(num):
+    return num % 2 == 0
