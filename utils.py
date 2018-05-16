@@ -34,3 +34,7 @@ def format_string(s):
 # Commit #31 - Updated on 2018-05-02 04:12:10
 def is_even(num):
     return num % 2 == 0
+
+# Commit #32 - Updated on 2018-05-16 10:10:46
+def is_even(num):
+    return num % 2 == 0
