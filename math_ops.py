@@ -30,3 +30,7 @@ def factorial(n):
 # Commit #37 - Updated on 2018-05-31 11:08:37
 def multiply(a, b):
     return a * b
+
+# Commit #38 - Updated on 2018-05-31 21:40:29
+def power(base, exp):
+    return base ** exp
