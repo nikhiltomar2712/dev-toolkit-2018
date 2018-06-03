@@ -39,3 +39,7 @@
 class DataStore:
     def __init__(self):
         self.data = {}
+
+# Commit #39 - Updated on 2018-06-03 11:48:35
+    def set(self, key, val):
+        self.data[key] = val
