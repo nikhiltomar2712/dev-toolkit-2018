@@ -46,3 +46,7 @@ def unique_items(lst):
 # Commit #40 - Updated on 2018-06-06 14:09:04
 def reverse_list(lst):
     return lst[::-1]
+
+# Commit #43 - Updated on 2018-06-21 05:33:49
+def format_string(s):
+    return s.strip().capitalize()
