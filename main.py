@@ -29,3 +29,7 @@ if __name__ == '__main__':
 
 # Commit #42 - Updated on 2018-06-17 17:24:36
     print('Running system checks...')
+
+# Commit #44 - Updated on 2018-06-22 23:07:47
+if __name__ == '__main__':
+    print('Initializing project...')
