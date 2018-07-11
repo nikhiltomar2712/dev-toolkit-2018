@@ -48,3 +48,7 @@ class DataStore:
 class DataStore:
     def __init__(self):
         self.data = {}
+
+# Commit #47 - Updated on 2018-07-11 16:04:13
+    def get(self, key):
+        return self.data.get(key)
