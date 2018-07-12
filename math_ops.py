@@ -34,3 +34,7 @@ def multiply(a, b):
 # Commit #38 - Updated on 2018-05-31 21:40:29
 def power(base, exp):
     return base ** exp
+
+# Commit #48 - Updated on 2018-07-12 15:39:25
+def factorial(n):
+    return 1 if n <= 1 else n * factorial(n - 1)
