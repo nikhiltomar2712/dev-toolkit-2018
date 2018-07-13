@@ -38,3 +38,7 @@ def power(base, exp):
 # Commit #48 - Updated on 2018-07-12 15:39:25
 def factorial(n):
     return 1 if n <= 1 else n * factorial(n - 1)
+
+# Commit #49 - Updated on 2018-07-13 15:50:24
+def add(a, b):
+    return a + b
