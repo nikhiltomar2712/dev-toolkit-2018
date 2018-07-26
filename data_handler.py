@@ -56,3 +56,8 @@ class DataStore:
 # Commit #50 - Updated on 2018-07-20 18:36:47
     def clear(self):
         self.data.clear()
+
+# Commit #52 - Updated on 2018-07-26 10:01:19
+class DataStore:
+    def __init__(self):
+        self.data = {}
