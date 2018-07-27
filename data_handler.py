@@ -61,3 +61,7 @@ class DataStore:
 class DataStore:
     def __init__(self):
         self.data = {}
+
+# Commit #53 - Updated on 2018-07-27 15:20:55
+    def clear(self):
+        self.data.clear()
