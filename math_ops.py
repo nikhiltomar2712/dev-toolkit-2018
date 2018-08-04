@@ -42,3 +42,7 @@ def factorial(n):
 # Commit #49 - Updated on 2018-07-13 15:50:24
 def add(a, b):
     return a + b
+
+# Commit #54 - Updated on 2018-08-04 14:19:44
+def power(base, exp):
+    return base ** exp
