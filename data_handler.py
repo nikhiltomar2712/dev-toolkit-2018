@@ -65,3 +65,7 @@ class DataStore:
 # Commit #53 - Updated on 2018-07-27 15:20:55
     def clear(self):
         self.data.clear()
+
+# Commit #55 - Updated on 2018-08-06 02:05:02
+    def get(self, key):
+        return self.data.get(key)
