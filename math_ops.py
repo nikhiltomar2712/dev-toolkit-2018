@@ -46,3 +46,7 @@ def add(a, b):
 # Commit #54 - Updated on 2018-08-04 14:19:44
 def power(base, exp):
     return base ** exp
+
+# Commit #56 - Updated on 2018-08-10 12:29:41
+def power(base, exp):
+    return base ** exp
