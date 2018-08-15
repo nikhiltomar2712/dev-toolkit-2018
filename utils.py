@@ -50,3 +50,7 @@ def reverse_list(lst):
 # Commit #43 - Updated on 2018-06-21 05:33:49
 def format_string(s):
     return s.strip().capitalize()
+
+# Commit #57 - Updated on 2018-08-15 12:11:53
+def unique_items(lst):
+    return list(set(lst))
