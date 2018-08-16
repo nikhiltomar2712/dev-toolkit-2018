@@ -50,3 +50,7 @@ def power(base, exp):
 # Commit #56 - Updated on 2018-08-10 12:29:41
 def power(base, exp):
     return base ** exp
+
+# Commit #58 - Updated on 2018-08-16 07:41:20
+def multiply(a, b):
+    return a * b
