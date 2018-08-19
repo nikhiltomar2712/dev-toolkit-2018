@@ -54,3 +54,7 @@ def format_string(s):
 # Commit #57 - Updated on 2018-08-15 12:11:53
 def unique_items(lst):
     return list(set(lst))
+
+# Commit #59 - Updated on 2018-08-19 15:46:51
+def is_even(num):
+    return num % 2 == 0
