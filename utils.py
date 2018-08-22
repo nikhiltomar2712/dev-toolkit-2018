@@ -62,3 +62,7 @@ def is_even(num):
 # Commit #60 - Updated on 2018-08-19 17:03:35
 def is_even(num):
     return num % 2 == 0
+
+# Commit #61 - Updated on 2018-08-22 13:42:37
+def reverse_list(lst):
+    return lst[::-1]
