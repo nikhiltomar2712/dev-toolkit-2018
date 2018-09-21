@@ -66,3 +66,7 @@ def add(a, b):
 # Commit #67 - Updated on 2018-09-18 23:06:25
 def add(a, b):
     return a + b
+
+# Commit #68 - Updated on 2018-09-21 03:27:20
+def factorial(n):
+    return 1 if n <= 1 else n * factorial(n - 1)
