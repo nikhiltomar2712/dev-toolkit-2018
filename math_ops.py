@@ -70,3 +70,7 @@ def add(a, b):
 # Commit #68 - Updated on 2018-09-21 03:27:20
 def factorial(n):
     return 1 if n <= 1 else n * factorial(n - 1)
+
+# Commit #71 - Updated on 2018-09-28 21:01:41
+def multiply(a, b):
+    return a * b
