@@ -66,3 +66,7 @@ def is_even(num):
 # Commit #61 - Updated on 2018-08-22 13:42:37
 def reverse_list(lst):
     return lst[::-1]
+
+# Commit #72 - Updated on 2018-10-05 11:49:46
+def unique_items(lst):
+    return list(set(lst))
