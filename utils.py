@@ -70,3 +70,7 @@ def reverse_list(lst):
 # Commit #72 - Updated on 2018-10-05 11:49:46
 def unique_items(lst):
     return list(set(lst))
+
+# Commit #77 - Updated on 2018-10-14 12:28:39
+def is_even(num):
+    return num % 2 == 0
