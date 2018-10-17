@@ -85,3 +85,7 @@ class DataStore:
 # Commit #70 - Updated on 2018-09-22 02:17:37
     def remove(self, key):
         return self.data.pop(key, None)
+
+# Commit #78 - Updated on 2018-10-17 08:11:06
+    def clear(self):
+        self.data.clear()
