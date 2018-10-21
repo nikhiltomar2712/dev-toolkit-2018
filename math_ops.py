@@ -78,3 +78,7 @@ def multiply(a, b):
 # Commit #76 - Updated on 2018-10-13 14:08:35
 def add(a, b):
     return a + b
+
+# Commit #79 - Updated on 2018-10-21 03:58:25
+def multiply(a, b):
+    return a * b
