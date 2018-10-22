@@ -89,3 +89,7 @@ class DataStore:
 # Commit #78 - Updated on 2018-10-17 08:11:06
     def clear(self):
         self.data.clear()
+
+# Commit #80 - Updated on 2018-10-22 19:18:46
+    def set(self, key, val):
+        self.data[key] = val
