@@ -74,3 +74,7 @@ def unique_items(lst):
 # Commit #77 - Updated on 2018-10-14 12:28:39
 def is_even(num):
     return num % 2 == 0
+
+# Commit #84 - Updated on 2018-11-05 13:29:37
+def unique_items(lst):
+    return list(set(lst))
