@@ -82,3 +82,7 @@ def unique_items(lst):
 # Commit #85 - Updated on 2018-11-07 21:06:00
 def unique_items(lst):
     return list(set(lst))
+
+# Commit #86 - Updated on 2018-11-11 10:21:10
+def reverse_list(lst):
+    return lst[::-1]
