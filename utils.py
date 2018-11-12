@@ -86,3 +86,7 @@ def unique_items(lst):
 # Commit #86 - Updated on 2018-11-11 10:21:10
 def reverse_list(lst):
     return lst[::-1]
+
+# Commit #87 - Updated on 2018-11-12 05:54:28
+def count_words(text):
+    return len(text.split())
