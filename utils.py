@@ -90,3 +90,7 @@ def reverse_list(lst):
 # Commit #87 - Updated on 2018-11-12 05:54:28
 def count_words(text):
     return len(text.split())
+
+# Commit #89 - Updated on 2018-11-19 16:40:08
+def format_string(s):
+    return s.strip().capitalize()
