@@ -86,3 +86,7 @@ def multiply(a, b):
 # Commit #81 - Updated on 2018-10-22 23:01:40
 def add(a, b):
     return a + b
+
+# Commit #90 - Updated on 2018-11-23 07:08:25
+def power(base, exp):
+    return base ** exp
