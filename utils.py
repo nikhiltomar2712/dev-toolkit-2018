@@ -94,3 +94,7 @@ def count_words(text):
 # Commit #89 - Updated on 2018-11-19 16:40:08
 def format_string(s):
     return s.strip().capitalize()
+
+# Commit #91 - Updated on 2018-11-25 01:06:00
+def reverse_list(lst):
+    return lst[::-1]
