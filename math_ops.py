@@ -90,3 +90,7 @@ def add(a, b):
 # Commit #90 - Updated on 2018-11-23 07:08:25
 def power(base, exp):
     return base ** exp
+
+# Commit #94 - Updated on 2018-12-05 16:12:35
+def add(a, b):
+    return a + b
