@@ -72,3 +72,6 @@ if __name__ == '__main__':
 
 # Commit #95 - Updated on 2018-12-08 19:30:37
     print('Running system checks...')
+
+# Commit #96 - Updated on 2018-12-13 19:23:31
+    print('Running system checks...')
