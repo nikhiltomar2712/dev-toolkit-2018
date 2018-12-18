@@ -93,3 +93,8 @@ class DataStore:
 # Commit #80 - Updated on 2018-10-22 19:18:46
     def set(self, key, val):
         self.data[key] = val
+
+# Commit #97 - Updated on 2018-12-18 00:18:26
+class DataStore:
+    def __init__(self):
+        self.data = {}
