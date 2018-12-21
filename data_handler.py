@@ -102,3 +102,7 @@ class DataStore:
 # Commit #98 - Updated on 2018-12-18 19:34:47
     def get(self, key):
         return self.data.get(key)
+
+# Commit #99 - Updated on 2018-12-21 08:04:13
+    def set(self, key, val):
+        self.data[key] = val
