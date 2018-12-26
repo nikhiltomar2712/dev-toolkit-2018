@@ -98,3 +98,7 @@ def format_string(s):
 # Commit #91 - Updated on 2018-11-25 01:06:00
 def reverse_list(lst):
     return lst[::-1]
+
+# Commit #100 - Updated on 2018-12-26 11:01:40
+def is_even(num):
+    return num % 2 == 0
